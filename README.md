@@ -17,7 +17,7 @@
 
 ## 🖥️ Dashboard Preview
 
-![FMCG Sales Dashboard](FMCG_Dashboard.png)
+![FMCG Sales Dashboard](FMCG_Sales_Intelligence_Dashboard.png)
 
 ## 📌 Project Overview
 
